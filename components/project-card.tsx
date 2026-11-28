@@ -9,13 +9,29 @@ interface ProjectCardProps {
   technologies: string[]
   githubUrl?: string
   liveUrl?: string
+  category?: string
+  status?: "live" | "in-progress" | "completed"
+  client?: string
 }
 
-export default function ProjectCard({ title, description, technologies, githubUrl, liveUrl }: ProjectCardProps) {
+const statusLabel = { live: "Live", "in-progress": "In progress", completed: "Completed" } as const
+
+export default function ProjectCard({ title, description, technologies, githubUrl, liveUrl, category, status, client }: ProjectCardProps) {
   return (
     <Card className="overflow-hidden">
       <CardHeader className="pb-3">
+        {(category || status) && (
+          <div className="flex flex-wrap items-center gap-2 mb-2">
+            {category && <Badge variant="outline">{category}</Badge>}
+            {status && (
+              <Badge variant={status === "in-progress" ? "default" : "secondary"}>
+                {statusLabel[status]}
+              </Badge>
+            )}
+          </div>
+        )}
         <CardTitle>{title}</CardTitle>
+        {client && <p className="text-sm text-muted-foreground mt-1">Client: {client}</p>}
       </CardHeader>
       <CardContent>
         <p className="text-muted-foreground mb-4">{description}</p>

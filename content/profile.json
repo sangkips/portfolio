@@ -1,0 +1,19 @@
+{
+  "name": "Kipkoech Sang",
+  "headline": "Software Engineer",
+  "tagline": "Building robust, scalable systems with Python, Golang and TypeScript",
+  "about": [
+    "I'm a backend developer with over 4 years of experience building scalable, high-performance systems. I specialize in Python and Golang development, with expertise in microservices architecture, API design, and database optimization.",
+    "My passion lies in creating efficient, maintainable code that solves real-world problems. I enjoy working on complex backend systems and have experience with various cloud platforms and containerization technologies."
+  ],
+  "quickFacts": [
+    { "label": "Backend", "value": "Golang, Python" },
+    { "label": "Experience", "value": "4+ years" },
+    { "label": "Frontend", "value": "React, Next.js" },
+    { "label": "Interests", "value": "Open Source, Cloud Computing, DevOps" }
+  ],
+  "contactIntro": "I'm currently open to new opportunities and collaborations. Feel free to reach out if you'd like to discuss a project or position.",
+  "email": "sangkipkoech@gmail.com",
+  "github": "https://github.com/sangkips",
+  "linkedin": "https://www.linkedin.com/in/sangkips/"
+}
