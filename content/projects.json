@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "title": "Fleet Management System",
+      "description": "Fleet Management System is a telematics system integrating telecommunications and informatics to monitor and manage vehicles remotely. It involves collecting, transmitting, and analyzing vehicle data like location, speed, fuel usage, engine diagnostics, and driver behavior through embedded devices or external hardware.",
+      "category": "Web app",
+      "status": "live",
+      "client": "",
+      "technologies": ["Golang", "TypeScript", "MongoDB", "Redis", "WebSockets", "go-chi"],
+      "githubUrl": "https://github.com/sangkips/vehicle-telematics",
+      "liveUrl": "https://telematics.autoscaleops.com"
+    },
+    {
+      "title": "Retail Management System",
+      "description": "Real-time Retail Management System with Dashboards and analytics using Grafana Dashboards.",
+      "category": "POS / Retail",
+      "status": "live",
+      "client": "",
+      "technologies": ["Golang", "TypeScript", "Next.js", "Grafana", "K8s", "Docker", "Helm", "Github Actions", "Gin", "Redis"],
+      "githubUrl": "https://github.com/sangkips/crm-backend",
+      "liveUrl": "https://investify.autoscaleops.com"
+    },
+    {
+      "title": "Data Processing Pipeline",
+      "description": "High-performance data processing system using Python, Kafka, and Spark.",
+      "category": "Data",
+      "status": "completed",
+      "client": "",
+      "technologies": ["FastAPI", "Apache Kafka", "Apache Spark", "Redis", "Next.js", "PostgreSQL"],
+      "githubUrl": "https://github.com/sangkips/datalift-frontend",
+      "liveUrl": ""
+    },
+    {
+      "title": "Document Upload",
+      "description": "Secure Document upload with authentication and request validation.",
+      "category": "Backend service",
+      "status": "completed",
+      "client": "",
+      "technologies": ["Golang", "S3", "JWT", "Pinata"],
+      "githubUrl": "https://github.com/sangkips/fileupload",
+      "liveUrl": ""
+    },
+    {
+      "title": "AI Visualization Assistant",
+      "description": "AI presentation assistant for generating visualizations",
+      "category": "AI",
+      "status": "live",
+      "client": "",
+      "technologies": ["Python", "SQLAlchemy", "PostgreSQL", "LLM"],
+      "githubUrl": "",
+      "liveUrl": "https://vizagent-yzvo-g098mi63w-sangs-projects-df772ab9.vercel.app/"
+    },
+    {
+      "title": "Reading Buddy - Interactive Learning App",
+      "description": "A mobile learning application built with React Native and Expo, designed to help children develop reading and pronunciation skills through interactive chat, practice sessions, and gamified progress tracking.",
+      "category": "Mobile app",
+      "status": "completed",
+      "client": "",
+      "technologies": ["React Native", "Expo SDK", "Supabase", "Expo Speech API"],
+      "githubUrl": "https://github.com/sangkips/kids-tutor",
+      "liveUrl": ""
+    },
+    {
+      "title": "Campaign Dispatch Service",
+      "description": "A service for managing and dispatching personalized marketing campaigns via SMS and WhatsApp. The service supports immediate and scheduled campaign dispatch with template-based message personalization.",
+      "category": "Backend service",
+      "status": "completed",
+      "client": "",
+      "technologies": ["Golang", "TypeScript", "PostgreSQL", "Redis", "RabbitMQ", "go-chi"],
+      "githubUrl": "https://github.com/sangkips/campaign-dispatch-service",
+      "liveUrl": ""
+    },
+    {
+      "title": "Helm Charts",
+      "description": "Helm charts for managing Kubernetes resources",
+      "category": "DevOps / Infrastructure",
+      "status": "completed",
+      "client": "",
+      "technologies": ["Helm"],
+      "githubUrl": "https://github.com/sangkips/fleet-infra",
+      "liveUrl": ""
+    }
+  ]
+}

@@ -30,3 +30,20 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Editing content
+
+All site content (profile, services, projects, experience, skills) lives in `content/*.json`
+and is edited through the Keystatic admin UI — no code changes needed.
+
+- **Locally:** `npm run dev`, open http://localhost:3000/keystatic, edit, save. Changes are written to `content/`; commit and push.
+- **From anywhere (after GitHub setup below):** open `https://<your-site>/keystatic`, sign in with GitHub, edit, save. Keystatic commits to `main` and Vercel redeploys.
+- **Quick fallback:** edit `content/*.json` directly on github.com.
+
+### One-time GitHub setup
+
+1. Locally, create `.env` containing `NEXT_PUBLIC_KEYSTATIC_GITHUB_APP_SLUG=placeholder` (this switches Keystatic to GitHub mode), run `npm run dev`, open http://localhost:3000/keystatic/setup, and follow the prompts to create the GitHub App. Keystatic appends the real values to `.env`; then delete the `placeholder` line and restart `npm run dev`.
+2. In the GitHub App settings, add the callback URL `https://<your-site>/api/keystatic/github/oauth/callback`, and install the app on the `portfolio` repo.
+3. Copy the four `KEYSTATIC_*` / `NEXT_PUBLIC_KEYSTATIC_*` values from `.env` into Vercel → Project → Settings → Environment Variables, then redeploy.
+
+Until step 3 is done, `/keystatic` returns 404 on the live site.

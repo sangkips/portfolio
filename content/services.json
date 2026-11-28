@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "title": "Point of Sale (POS) Systems",
+      "description": "Sales, inventory and stock management for retail businesses such as hardware stores, with web dashboards and mobile apps."
+    },
+    {
+      "title": "Club Management Systems",
+      "description": "Membership, payments and operations management for clubs, with companion mobile apps for members and staff."
+    },
+    {
+      "title": "Mobile Apps",
+      "description": "Cross-platform mobile apps built with React Native and Expo, connected to reliable backends."
+    },
+    {
+      "title": "Backend Systems & APIs",
+      "description": "Scalable APIs, microservices and event-driven systems in Python and Golang."
+    },
+    {
+      "title": "Data Pipelines & DevOps",
+      "description": "Data pipelines, dashboards, CI/CD, Docker and Kubernetes deployments on AWS and GCP."
+    }
+  ]
+}

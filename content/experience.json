@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "title": "Senior Backend Developer",
+      "company": "Tech Care For All",
+      "period": "2024 August - Present",
+      "description": "Lead backend development for a distributed system handling thousands of requests daily. Implemented microservices architecture using Python and Kubernetes.",
+      "achievements": [
+        "Reduced API response time by 40% through code optimization and caching strategies",
+        "Designed and implemented a scalable event-driven architecture",
+        "Led migration from monolith to microservices, improving deployment frequency by 80%"
+      ]
+    },
+    {
+      "title": "Backend Developer",
+      "company": "Untapped Global.",
+      "period": "2023 March - 2024 July",
+      "description": "Developed and maintained Python-based data processing pipelines and APIs for a financial technology platform.",
+      "achievements": [
+        "Built RESTful APIs using Django and Flask serving many daily users",
+        "Optimized database queries resulting in 50% faster report generation",
+        "Implemented automated testing that increased code coverage from 65% to 90%"
+      ]
+    },
+    {
+      "title": "Backend Engineer",
+      "company": "SpaceyaTech",
+      "period": "2022 January - 2023 February",
+      "description": "Software developer for an early-stage startup, focusing primarily on backend systems and infrastructure.",
+      "achievements": [
+        "Designed and implemented the initial backend architecture using Python",
+        "Set up CI/CD pipelines and deployment workflows",
+        "Integrated third-party APIs and payment processing systems"
+      ]
+    }
+  ]
+}

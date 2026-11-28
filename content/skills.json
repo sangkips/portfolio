@@ -1,0 +1,21 @@
+{
+  "categories": [
+    { "name": "Programming Languages", "skills": [
+      { "name": "Python", "level": 90 }, { "name": "Golang", "level": 85 }, { "name": "JavaScript", "level": 70 },
+      { "name": "Artificial Intelligence", "level": 80 }, { "name": "Bash", "level": 65 } ] },
+    { "name": "Frameworks & Libraries", "skills": [
+      { "name": "Django", "level": 85 }, { "name": "Flask", "level": 80 }, { "name": "FastAPI", "level": 75 },
+      { "name": "Gin", "level": 80 }, { "name": "Echo", "level": 70 }, { "name": "go-chi", "level": 70 } ] },
+    { "name": "Databases", "skills": [
+      { "name": "PostgreSQL", "level": 85 }, { "name": "MongoDB", "level": 75 }, { "name": "Redis", "level": 80 },
+      { "name": "MySQL", "level": 70 } ] },
+    { "name": "DevOps & Cloud", "skills": [
+      { "name": "Docker", "level": 85 }, { "name": "Kubernetes", "level": 75 }, { "name": "AWS", "level": 80 },
+      { "name": "GCP", "level": 70 }, { "name": "CI/CD", "level": 80 }, { "name": "Terraform", "level": 65 } ] },
+    { "name": "Data", "skills": [
+      { "name": "Airflow", "level": 85 }, { "name": "Looker Studio", "level": 75 }, { "name": "Metabase", "level": 80 },
+      { "name": "Airbyte", "level": 70 } ] },
+    { "name": "Queues", "skills": [
+      { "name": "RabbitMQ", "level": 85 }, { "name": "Kafka", "level": 80 } ] }
+  ]
+}
