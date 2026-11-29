@@ -16,7 +16,7 @@
     {
       "title": "Software Engineer",
       "company": "Untapped Global.",
-      "period": "2023 March - 2024 July",
+      "period": "March 2023  -  July 2024",
       "description": "Developed and maintained Python-based data processing pipelines and APIs for a financial technology platform.",
       "achievements": [
         "Built and maintained backend APIs and payment-adjacent infrastructure while owning most of the platform's DevOps work:\nprovisioned AWS infrastructure with Terraform, packaged services with Helm on Kubernetes, and configured VPN\nconnectivity between environments",
@@ -29,7 +29,7 @@
     {
       "title": "Backend Engineer",
       "company": "SpaceyaTech",
-      "period": "2022 January - 2023 February",
+      "period": "January 2022 - February 2023 ",
       "description": "Software developer for an early-stage startup, focusing primarily on backend systems and infrastructure.",
       "achievements": [
         "Built scalable RESTful backend services and APIs supporting a growing user base.",
