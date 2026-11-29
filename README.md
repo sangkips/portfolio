@@ -40,6 +40,8 @@ and is edited through the Keystatic admin UI — no code changes needed.
 - **From anywhere (after GitHub setup below):** open `https://<your-site>/keystatic`, sign in with GitHub, edit, save. Keystatic commits to `main` and Vercel redeploys.
 - **Quick fallback:** edit `content/*.json` directly on github.com.
 
+The downloadable CV (`/cv.pdf`, the "Download CV" button) is generated at build time from `content/profile.json`, `content/experience.json` and `content/cv.json` (summary, core skills, CV projects). Edit the "CV (PDF download)" section in Keystatic to change it.
+
 ### One-time GitHub setup
 
 1. Locally, create `.env` containing `NEXT_PUBLIC_KEYSTATIC_GITHUB_APP_SLUG=placeholder` (this switches Keystatic to GitHub mode), run `npm run dev`, open http://localhost:3000/keystatic/setup, and follow the prompts to create the GitHub App. Keystatic appends the real values to `.env`; then delete the `placeholder` line and restart `npm run dev`.

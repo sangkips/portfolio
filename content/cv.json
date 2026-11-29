@@ -1,0 +1,46 @@
+{
+  "title": "Software Engineer",
+  "phone": "+254 729 640 480",
+  "location": "Nairobi, Kenya",
+  "summary": "Software engineer with 5+ years of experience building and operating production services in Python (FastAPI/Django), Node.js, and Go. Track record designing RESTful APIs, event-driven and asynchronous workflows, and payment transaction logic with a strong focus on idempotency and data correctness. Hands-on with PostgreSQL/RDS, Redis, and time-series data stores, and comfortable deploying and operating services on AWS. Experienced debugging production issues via centralized logs/metrics and handling failed-message and dead-letter-queue scenarios. I also have experience working in the DevOps field.",
+  "coreSkills": [
+    {
+      "label": "Backend and APIs",
+      "value": "Python (FastAPI, Django), Go — RESTful API design, microservices architecture"
+    },
+    {
+      "label": "Databases",
+      "value": "PostgreSQL / AWS RDS, Redis, MySQL"
+    },
+    {
+      "label": "Async and Messaging",
+      "value": "Kafka, RabbitMQ, Goroutine worker pools, retry/backoff and idempotency patterns, dead-letter-queue (DLQ) handling"
+    },
+    {
+      "label": "AWS and Cloud",
+      "value": "EC2, EKS, ECS-style container deployment, RDS, S3, Route 53, VPC, IAM, CloudWatch"
+    },
+    {
+      "label": "Containers and CI/CD",
+      "value": "Docker, Kubernetes (k3s and EKS), Helm, ArgoCD, GitHub Actions, Terraform"
+    },
+    {
+      "label": "Observability",
+      "value": "Prometheus, Grafana, Loki, CloudWatch; proactive monitoring, alerting, root-cause analysis"
+    },
+    {
+      "label": "Practices",
+      "value": "Code reviews, unit/integration testing, Git-based collaborative workflows, technical documentation"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Kubernetes Homelab (k3s)",
+      "subtitle": "Personal Project",
+      "bullets": [
+        "Designed and maintain a production-grade k3s cluster running backend and frontend services behind Traefik, with ArgoCD-based GitOps, secrets management, and an observability stack (Prometheus, Grafana, Loki).",
+        "Applied enterprise DevOps practices: GitOps, automated backups, disaster-recovery testing, and Docker-based containerization end-to-end."
+      ]
+    }
+  ]
+}

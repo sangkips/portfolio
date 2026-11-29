@@ -16,6 +16,7 @@ export default config({
     brand: { name: "Portfolio" },
     navigation: {
       Content: ["profile", "services", "projects", "experience", "skills"],
+      "Downloadable CV": ["cv"],
     },
   },
   singletons: {
@@ -164,6 +165,35 @@ export default config({
             ),
           }),
           { label: "Skill categories", itemLabel: (p) => p.fields.name.value || "Category" }
+        ),
+      },
+    }),
+    cv: singleton({
+      label: "CV (PDF download)",
+      path: "content/cv",
+      format: json,
+      schema: {
+        title: fields.text({ label: "Title under your name" }),
+        phone: fields.text({ label: "Phone (leave empty to hide)" }),
+        location: fields.text({ label: "Location" }),
+        summary: fields.text({ label: "Professional summary", multiline: true }),
+        coreSkills: fields.array(
+          fields.object({
+            label: fields.text({ label: "Group" }),
+            value: fields.text({ label: "Skills", multiline: true }),
+          }),
+          { label: "Core technical skills", itemLabel: (p) => p.fields.label.value || "Skill group" }
+        ),
+        projects: fields.array(
+          fields.object({
+            title: fields.text({ label: "Title" }),
+            subtitle: fields.text({ label: "Subtitle", description: "e.g. Personal Project" }),
+            bullets: fields.array(fields.text({ label: "Point", multiline: true }), {
+              label: "Points",
+              itemLabel: (p) => p.value.slice(0, 60) || "Point",
+            }),
+          }),
+          { label: "Projects (CV only)", itemLabel: (p) => p.fields.title.value || "Project" }
         ),
       },
     }),
