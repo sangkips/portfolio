@@ -14,14 +14,16 @@
       ]
     },
     {
-      "title": "Backend Developer",
+      "title": "Software Engineer",
       "company": "Untapped Global.",
       "period": "2023 March - 2024 July",
       "description": "Developed and maintained Python-based data processing pipelines and APIs for a financial technology platform.",
       "achievements": [
-        "Built RESTful APIs using Django and Flask serving many daily users",
-        "Optimized database queries resulting in 50% faster report generation",
-        "Implemented automated testing that increased code coverage from 65% to 90%"
+        "Built and maintained backend APIs and payment-adjacent infrastructure while owning most of the platform's DevOps work:\nprovisioned AWS infrastructure with Terraform, packaged services with Helm on Kubernetes, and configured VPN\nconnectivity between environments",
+        "Built and maintained CI/CD pipelines using GitHub Actions, enabling weekly production deployments with consistent\nreliability and minimal downtime.",
+        "Designed reliable, asynchronous background job processing systems using RabbitMQ and Kafka, with retry policies and fault\ntolerance for payment and transactional workflows.",
+        "Improved backend API performance through PostgreSQL query optimization and Redis caching strategies, reducing response\ntimes under load.",
+        "Implemented secure backend architecture following best practices for input validation, authentication, and authorization."
       ]
     },
     {
@@ -30,9 +32,29 @@
       "period": "2022 January - 2023 February",
       "description": "Software developer for an early-stage startup, focusing primarily on backend systems and infrastructure.",
       "achievements": [
-        "Designed and implemented the initial backend architecture using Python",
-        "Set up CI/CD pipelines and deployment workflows",
-        "Integrated third-party APIs and payment processing systems"
+        "Built scalable RESTful backend services and APIs supporting a growing user base.",
+        "Automated deployment processes, improving release consistency and reducing manual effort.",
+        "Improved system performance and reduced database load through PostgreSQL optimization and Redis caching.",
+        "Mentored junior developers and contributed to team knowledge-sharing on backend best practices."
+      ]
+    },
+    {
+      "title": "System Administrator",
+      "company": "Paytech Limited",
+      "period": "April 2016 – May 2020",
+      "achievements": [
+        "Deployed and maintained AWS cloud infrastructure supporting business-critical payment processing systems.",
+        "Implemented monitoring and alerting to proactively detect and resolve infrastructure issues.",
+        "Automated system administration tasks using Python and PowerShell, reducing manual operational overhead."
+      ]
+    },
+    {
+      "title": "Technical Support Engineer",
+      "company": "MicroLan Kenya Limited",
+      "period": "January 2014 – March 2016",
+      "achievements": [
+        "Provided systems administration, hardware/software installation, and technical support; configured network systems and\nsecurity software for clients.",
+        "Server configurations for the newly installed infrastructure to the different government ministries and departments."
       ]
     }
   ]
