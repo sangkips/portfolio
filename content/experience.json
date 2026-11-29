@@ -6,7 +6,11 @@
       "period": "2024 August - Present",
       "description": "Lead backend development for a distributed system handling thousands of requests daily. Implemented microservices architecture using Python and Kubernetes.",
       "achievements": [
-        "- Develop backend services in Python (FastAPI) and Go, working with PostgreSQL/RDS as the core datastore for business-\ncritical, high-volume user data.\n- Built Redis warm-caching and Go worker pools with retry policies, idempotency, and exponential backoff to resolve service\nunavailability during traffic spikes and direct experience with the reliability patterns needed for ledger-style transaction\nprocessing.\n- Used Kafka and RabbitMQ to drive event-driven, asynchronous processing between services, decoupling high-traffic\nworkflows and improving fault tolerance.\n- Architected and optimized PostgreSQL schemas, indexes, and complex queries to reliably handle 300,000+ user records at\nhigh performance.\n- Deploy and operate services on AWS and implement full-stack observability with Prometheus, Grafana, and Loki\n- Collaborate with product and operations teams to translate business requirements into production-ready technical\nsolutions, including code reviews and technical documentation."
+        "Develop backend services in Python (FastAPI) and Go, working with PostgreSQL/RDS as the core datastore for business-\ncritical, high-volume user data.",
+        "Built Redis warm-caching and Go worker pools with retry policies, idempotency, and exponential backoff to resolve service\nunavailability during traffic spikes and direct experience with the reliability patterns needed for ledger-style transaction\nprocessing.",
+        "Used Kafka and RabbitMQ to drive event-driven, asynchronous processing between services, decoupling high-traffic\nworkflows and improving fault tolerance.",
+        "Architected and optimized PostgreSQL schemas, indexes, and complex queries to reliably handle 300,000+ user records at\nhigh performance.",
+        "Deploy and operate services on AWS and implement full-stack observability with Prometheus, Grafana, and Loki"
       ]
     },
     {
