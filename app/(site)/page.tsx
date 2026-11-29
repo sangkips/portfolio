@@ -1,4 +1,4 @@
-import { Github, Mail, Linkedin } from "lucide-react";
+import { Download, Github, Mail, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ProjectCard from "@/components/project-card";
 import SkillBadge from "@/components/skill-badge";
@@ -96,6 +96,15 @@ export default async function Home() {
               <div className="mt-8 flex gap-4 justify-center text-center">
                 <Button>
                   <a href="#contact">Get in touch</a>
+                </Button>
+                <Button variant="outline" asChild>
+                  <a
+                    href="/cv.pdf"
+                    download={`${profile.name.replace(/\s+/g, "_")}_CV.pdf`}
+                  >
+                    <Download className="h-4 w-4" />
+                    Download CV
+                  </a>
                 </Button>
               </div>
             </div>

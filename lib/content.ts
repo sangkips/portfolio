@@ -20,3 +20,12 @@ export async function getContent() {
     skills: skills?.categories ?? [],
   };
 }
+
+export async function getCv() {
+  const [profile, experience, cv] = await Promise.all([
+    reader.singletons.profile.readOrThrow(),
+    reader.singletons.experience.read(),
+    reader.singletons.cv.readOrThrow(),
+  ]);
+  return { profile, experience: experience?.items ?? [], cv };
+}
